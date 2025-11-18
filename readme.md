@@ -1,0 +1,3 @@
+# Project for SWEN30006 Software Modelling and Design - UniMelb
+
+- The task involved improving the design of the existing codebase, refactoring it for better performance and readability, and adding new features such as multiple ways to score cards and supporting different types of AI players (human, random, greedy, and clever). This project required me to apply design patterns and create sequence diagrams to ensure the system was well-structured and easy to extend

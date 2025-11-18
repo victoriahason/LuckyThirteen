@@ -1,0 +1,12 @@
+setting up playerstrategies
+player 0 is random
+player 1 is random
+player 2 is random
+player 3 is random
+FlogResult = Round1:P0-1H-2H,P1-2D-3D,P2-2C-3C,P3-2S-3S,Score:0,0,0,0,
+:Round2:P0-1H-2H,P1-3D-4D,P2-3C-4C,P3-3S-4S,Score:0,0,0,0,
+:Round3:P0-1H-2H,P1-4D-9D,P2-4C-9C,P3-4S-9S,Score:0,0,0,0,
+=Round4:P0-1H-2H,P1-9D-10D,P2-9C-10C,P3-9S-10S,Score:0,0,0,0,
+EndGame:9,38,19,76,
+
+Winners:3
